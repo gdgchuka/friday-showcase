@@ -6,7 +6,7 @@ This repository is the permanent index for our **Friday Showcase**—a Wall of F
 
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
 - **Visual Wall of Fame (Notion):** `[Add Notion Showcase URL]`
-- **Submit a Project (Permanent Form):** (Google Form URL)[https://forms.gle/KKRNiNUEApM6yjhR7]
+- **Submit a Project (Permanent Form):** [Google Form URL](https://forms.gle/KKRNiNUEApM6yjhR7)
 
 ---
 
