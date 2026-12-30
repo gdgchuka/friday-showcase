@@ -6,7 +6,7 @@ This repository is the permanent index for our **Friday Showcase**—a Wall of F
 
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
 - **Visual Wall of Fame (Notion):** `[Add Notion Showcase URL]`
-- **Submit a Project (Permanent Form):** `[Add Google Form URL]`
+- **Submit a Project (Permanent Form):** (Google Form URL)[https://forms.gle/KKRNiNUEApM6yjhR7]
 
 ---
 
@@ -21,7 +21,7 @@ This repository is the permanent index for our **Friday Showcase**—a Wall of F
 
 ## How Submissions Work
 
-1. **Submit once:** Fill out the permanent Google Form with your public repo URL, 1-line pitch, stack, and a screenshot/demo link.
+1. **Submit once:** Fill out the permanent [Google Form](https://forms.gle/KKRNiNUEApM6yjhR7) with your public repo URL, 1-line pitch, stack, and a screenshot/demo link.
 2. **Ownership stays yours:** Your code remains in your personal GitHub account unless you explicitly request an org transfer.
 3. **Lead review:** Core leads verify that the repo is public, has a basic `README.md`, and contains no exposed secrets or API keys.
 4. **Triple-channel drop:** Approved builds get a **Notion** card, an **Instagram** spotlight, and a row/entry here.
