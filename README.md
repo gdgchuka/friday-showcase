@@ -14,6 +14,7 @@ This repository is the permanent index for our **Friday Showcase**—a Wall of F
 
 | Week | Project | Builder(s) | Stack | Links |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | [Campus Hub App](./submissions/2027-01-01-campus-hub-app.md) | `@_isaack_205` · `isaack205` | `React, Node, Mongo DB, HTML/CSS, Express, Tailwind CSS` | [Repo](https://github.com/isaack205/University-app) · [Demo](https://campushubapp.co.ke) |
 | `YYYY-MM-DD` | `[Project Name]` | `@builder_ig` · `[github-user]` | `React`, `Node`, `AI` | [Repo](https://github.com/user/repo) · [Demo](#) |
 
 > Add new entries at the top of the table each Friday so the most recent builds appear first.
