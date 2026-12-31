@@ -5,7 +5,7 @@
 This repository is the permanent index for our **Friday Showcase**—a Wall of Fame celebrating projects built by members of **GDG on Campus — Chuka University**. Builders keep full ownership of their personal GitHub repositories; we link, archive metadata, and spotlight them here alongside **Notion** and **Instagram**.
 
 - **Instagram:** [@gdgchuka](https://instagram.com/gdgchuka)
-- **Visual Wall of Fame (Notion):** `[Add Notion Showcase URL]`
+- **Visual Wall of Fame (Notion):** [Notion Showcase URL](https://hurricane-fiber-aa1.notion.site/GDG-Chuka-Friday-Showcase-447394279ee980249718f212f922bc91)
 - **Submit a Project (Permanent Form):** [Google Form URL](https://forms.gle/KKRNiNUEApM6yjhR7)
 
 ---
